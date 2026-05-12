@@ -4,9 +4,12 @@
   "private": true,
   "packageManager": "pnpm@10.15.1",
   "scripts": {
-    "check": "pnpm -r check",
+    "check": "node scripts/run-workspace-script.mjs check",
     "dev": "pnpm --filter @draftwise/server dev",
-    "test": "pnpm -r test"
+    "test": "node scripts/run-workspace-script.mjs test"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["better-sqlite3", "esbuild"]
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
