@@ -1,0 +1,17 @@
+{
+  "name": "@draftwise/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@draftwise/shared": "workspace:*",
+    "@fastify/static": "^8.0.4",
+    "fastify": "^5.1.0"
+  }
+}
